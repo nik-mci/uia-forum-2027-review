@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/journey.BLXeQXDV.js","_astro/three.module.CluaXQWR.js"])))=>i.map(i=>d[i]);
+import{n as e,r as t,t as n}from"./preload-helper.BdkPvX80.js";var r=document.querySelector(`.city-stage`),i=document.querySelector(`[data-city]`);r&&i&&e()&&t(r,()=>{n(async()=>{let{start:e}=await import(`./journey.BLXeQXDV.js`);return{start:e}},__vite__mapDeps([0,1])).then(({start:e})=>e(r,i))});
