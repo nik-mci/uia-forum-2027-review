@@ -1,1 +1,0 @@
-var e={side:`(min-width: 64rem)`,over:`(max-width: 63.99rem) and (max-aspect-ratio: 4/5)`},t={side:{x:.66,y:.52,across:null,opening:{y:.52,across:null},station:{y:.52,across:null}},over:{x:.5,y:.3,across:.6,opening:{y:.8,across:1},station:{y:.3,across:.45}}},n=()=>Object.keys(e).find(t=>matchMedia(e[t]).matches)??null;export{e as n,n as r,t};
