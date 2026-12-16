@@ -1,1 +1,0 @@
-var e=(e,t=document.documentElement)=>{let n=getComputedStyle(t).getPropertyValue(e).trim();return parseFloat(n)*(n.endsWith(`ms`)?1:1e3)};export{e as t};

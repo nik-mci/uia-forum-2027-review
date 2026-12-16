@@ -1,0 +1,1 @@
+function e(){let e=new URLSearchParams(location.search).has(`3d`),t=[],n=0,r=`pending`;return{tick(i){if(r!==`pending`)return r;let a=i-n;if(n=i,a>1e3?t.length=0:t.push(a),t.length<20)return r;let o=[...t].sort((e,t)=>e-t)[t.length>>1];return r=e||o<=34?`fast`:`slow`,document.documentElement.dataset.frameMedian=o.toFixed(1),r}}}export{e as t};
