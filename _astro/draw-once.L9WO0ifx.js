@@ -1,1 +1,0 @@
-function e(e){if(!matchMedia(`(prefers-reduced-motion: no-preference)`).matches)return;let t=[...document.querySelectorAll(e)].filter(e=>!e.dataset.draw);if(!t.length)return;let n=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&(n.unobserve(t.target),t.target.dataset.draw=`in`)},{threshold:.3});for(let e of t)e.dataset.draw=`wait`,n.observe(e)}export{e as t};
